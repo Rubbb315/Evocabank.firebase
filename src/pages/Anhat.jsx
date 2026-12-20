@@ -108,9 +108,12 @@ function Anhat() {
                     <h1 className="text-white text-[40px] font-bold">
                         {page.h1visainfinity}
                     </h1>
-                    <p>
+                    <p className="text-white whitespace-pre-line">
                         {page.titleText}
                     </p>
+                    <button>
+                        
+                    </button>
                 </div>
             </main>
         </>
