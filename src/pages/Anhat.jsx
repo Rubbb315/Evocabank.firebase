@@ -111,7 +111,7 @@ function Anhat() {
                     <p className="text-white whitespace-pre-line">
                         {page.titleText}
                     </p>
-                    <button>
+                    <button className="text-[#6400dc] bg-white p-[10px] w-[180px] rounded-[30px]">
                         {page.btnimanalavelin}
                     </button>
                 </div>
