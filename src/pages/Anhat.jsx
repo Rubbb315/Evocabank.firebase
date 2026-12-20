@@ -70,7 +70,9 @@ function Anhat() {
                     </h1>
                 </div>
                 <div>
-                    
+                    <p>
+                        {page.titleVarker}
+                    </p>
                 </div>
             </section>
         </>
