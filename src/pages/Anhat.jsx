@@ -104,7 +104,7 @@ function Anhat() {
             </section>
             <br />
             <main>
-                <div>
+                <div className="bg-black w-full h-[80vh] rounded-bl-[150px]">
                     
                 </div>
             </main>
