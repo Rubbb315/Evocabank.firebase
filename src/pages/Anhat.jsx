@@ -167,7 +167,9 @@ function Anhat() {
                         <h1 className="font-bold text-[40px]">
                             {page.h1arcaclassic}
                         </h1>
-                        <p></p>
+                        <p className="whitespace-pre-line">
+                            {page.parcaclassic}
+                        </p>
                     </div>
                 </div>
             </main>
