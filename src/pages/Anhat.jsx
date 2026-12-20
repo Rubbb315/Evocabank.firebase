@@ -153,7 +153,12 @@ function Anhat() {
                                 {page.titlearcaclassic}
                             </p>
                         </div>
-                        <img src={page.minigiftqart} alt="" />
+                        <div>
+                            <img src={page.minigiftqart} alt="" />
+                            <p className="text-center">
+                                {page.titleminigiftqart}
+                            </p>
+                        </div>
                     </div>
                     <div>
                         <img className="w-[500px]" src={page.evocaqartimg} alt="" />
