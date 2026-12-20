@@ -163,7 +163,7 @@ function Anhat() {
                     <div>
                         <img className="w-[500px]" src={page.evocaqartimg} alt="" />
                     </div>
-                    <div>
+                    <div className="flex flex-col gap-[30px]">
                         <h1 className="font-bold text-[40px]">
                             {page.h1arcaclassic}
                         </h1>
