@@ -82,6 +82,9 @@ function Anhat() {
                     <p>
                         {page.titleHashivner}
                     </p>
+                    <p>
+                        {page.titlePoxancumner}
+                    </p>
                 </div>
             </section>
         </>
