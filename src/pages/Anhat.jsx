@@ -130,8 +130,8 @@ function Anhat() {
                             <h1 className="whitespace-pre-line text-bold text-[35px]">{page.h1scan}</h1>
                             <p className="text-[15px] whitespace-pre-line">{page.titlescan}</p>
                         </div>
-                        <div>
-                            <img src={page.QRCODEimg} alt="" />
+                        <div className="flex items-end gap-[10px]">
+                            <img className="w-[150px]" src={page.QRCODEimg} alt="" />
                             <button className="text-bold text-white bg-[#6400cd] w-[180px] rounded-[30px] p-[10px]">
                                 {page.btniaurish}
                             </button>
