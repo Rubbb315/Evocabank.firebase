@@ -128,7 +128,7 @@ function Anhat() {
                     <div>
                         <div>
                             <h1>{page.h1scan}</h1>
-                            
+                            <p>{page.titlescan}</p>
                         </div>
                     </div>
                 </div>
