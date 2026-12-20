@@ -104,12 +104,12 @@ function Anhat() {
             </section>
             <br />
             <main>
-                <div className="bg-black w-full h-[80vh] rounded-bl-[150px]">
-                    <div>
+                <div className="flex justify-around items-center bg-black w-full h-[80vh] rounded-bl-[150px]">
+                    <div className="flex flex-col gap-[30px]">
                         <h1 className="text-white text-[40px] font-bold">
                             {page.h1visainfinity}
                         </h1>
-                        <p className="text-white whitespace-pre-line">
+                        <p className="text-white whitespace-pre-line text-[20px]">
                             {page.titleText}
                         </p>
                         <button className="text-[#6400dc] bg-white p-[10px] w-[180px] rounded-[30px]">
