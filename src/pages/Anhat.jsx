@@ -76,6 +76,9 @@ function Anhat() {
                     <p>
                         {page.titleQarter}
                     </p>
+                    <p>
+                        {page.titleAvandner}
+                    </p>
                 </div>
             </section>
         </>
