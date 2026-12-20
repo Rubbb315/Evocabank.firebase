@@ -123,7 +123,10 @@ function Anhat() {
                 <br /><br />
                 <div>
                     <div>
-                        <img src="" alt="" />
+                        <img src={page.Scanimg} alt="" />
+                    </div>
+                    <div>
+                        
                     </div>
                 </div>
             </main>
