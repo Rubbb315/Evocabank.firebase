@@ -175,8 +175,8 @@ function Anhat() {
                         </button>
                     </div>
                 </div>
-                <div>
-                    
+                <div className="bg-[#6400cd] w-full h-[75vh]">
+
                 </div>
             </main>
         </>
