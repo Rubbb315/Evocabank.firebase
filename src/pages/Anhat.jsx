@@ -97,7 +97,7 @@ function Anhat() {
                     </p>
                 </div>
                 <div>
-                    <button>
+                    <button className="bg-[#6400dc] text-white p-[10px] rounded-[30px] w-[130px] font-bold">
                         {page.btnEvocaONLINE}
                     </button>
                 </div>
