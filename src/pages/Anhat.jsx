@@ -88,6 +88,9 @@ function Anhat() {
                     <p>
                         {page.titleArjetxter}
                     </p>
+                    <p>
+                        {page.titleEvocaSALARY}
+                    </p>
                 </div>
             </section>
         </>
