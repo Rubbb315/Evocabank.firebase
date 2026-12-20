@@ -139,8 +139,11 @@ function Anhat() {
                     </div>
                 </div>
                 <br />
-                <div className="bg-gray-200 w-full h-[80vh] rounded-t-[100px]">
-                
+                <div className="bg-gray-300 w-full h-[80vh] rounded-t-[100px]">
+                    <div>
+                        <img src={page.arcaunionpay} alt="" />
+                        
+                    </div>
                 </div>
             </main>
         </>
