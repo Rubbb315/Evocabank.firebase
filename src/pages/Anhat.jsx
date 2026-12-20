@@ -73,6 +73,9 @@ function Anhat() {
                     <p>
                         {page.titleVarker}
                     </p>
+                    <p>
+                        {page.titleQarter}
+                    </p>
                 </div>
             </section>
         </>
