@@ -139,8 +139,8 @@ function Anhat() {
                     </div>
                 </div>
                 <br />
-                <div>
-                    
+                <div className="bg-gray-200 w-full h-[80vh] rounded-t-[100px]">
+                
                 </div>
             </main>
         </>
