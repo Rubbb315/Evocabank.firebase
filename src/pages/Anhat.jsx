@@ -142,7 +142,7 @@ function Anhat() {
                 <div className="bg-gray-300 w-full h-[80vh] rounded-t-[100px]">
                     <div>
                         <img src={page.arcaunionpay} alt="" />
-                        
+                        <img src={page.evocaqartimg} alt="" />
                     </div>
                 </div>
             </main>
