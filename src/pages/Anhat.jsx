@@ -140,10 +140,13 @@ function Anhat() {
                 </div>
                 <br />
                 <div className="bg-gray-300 w-full h-[80vh] rounded-t-[100px]">
-                    <div>
+                    <div className="flex flex-col gap-[20px] w-[150px]">
                         <img src={page.arcaunionpay} alt="" />
                         <img src={page.evocaqartimg} alt="" />
                         <img src={page.minigiftqart} alt="" />
+                    </div>
+                    <div>
+                        
                     </div>
                 </div>
             </main>
