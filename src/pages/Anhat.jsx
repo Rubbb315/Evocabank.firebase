@@ -141,7 +141,12 @@ function Anhat() {
                 <br />
                 <div className="flex justify-around items-center bg-gray-300 w-full h-[80vh] rounded-t-[100px]">
                     <div className="flex flex-col gap-[50px] w-[150px]">
-                        <img src={page.arcaunionpay} alt="" />
+                        <div>
+                            <img src={page.arcaunionpay} alt="" />
+                            <p className="text-center">
+                                {page.titleunionpay}
+                            </p>
+                        </div>
                         <img src={page.evocaqartimg} alt="" />
                         <img src={page.minigiftqart} alt="" />
                     </div>
@@ -149,9 +154,10 @@ function Anhat() {
                         <img className="w-[500px]" src={page.evocaqartimg} alt="" />
                     </div>
                     <div>
-                        <h1>
+                        <h1 className="font-bold text-[40px]">
                             {page.h1arcaclassic}
                         </h1>
+                        <p></p>
                     </div>
                 </div>
             </main>
