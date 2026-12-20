@@ -127,8 +127,8 @@ function Anhat() {
                     </div>
                     <div>
                         <div>
-                            <h1 className="whitespace-per-line text-bold text-[35px]">{page.h1scan}</h1>
-                            <p className="text-[20px] whitespace-per-line">{page.titlescan}</p>
+                            <h1 className="whitespace-pre-line text-bold text-[35px]">{page.h1scan}</h1>
+                            <p className="text-[15px] whitespace-pre-line">{page.titlescan}</p>
                         </div>
                     </div>
                 </div>
