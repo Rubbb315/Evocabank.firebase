@@ -105,9 +105,12 @@ function Anhat() {
             <br />
             <main>
                 <div className="bg-black w-full h-[80vh] rounded-bl-[150px]">
-                    <h1>
+                    <h1 className="text-white text-[40px] font-bold">
                         {page.h1visainfinity}
                     </h1>
+                    <p>
+                        
+                    </p>
                 </div>
             </main>
         </>
