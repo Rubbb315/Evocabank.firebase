@@ -143,6 +143,7 @@ function Anhat() {
                     <div>
                         <img src={page.arcaunionpay} alt="" />
                         <img src={page.evocaqartimg} alt="" />
+                        <img src={page.minigiftqart} alt="" />
                     </div>
                 </div>
             </main>
