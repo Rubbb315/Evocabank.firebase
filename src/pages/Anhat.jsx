@@ -112,7 +112,7 @@ function Anhat() {
                         {page.titleText}
                     </p>
                     <button>
-                        
+                        {page.btnimanalavelin}
                     </button>
                 </div>
             </main>
