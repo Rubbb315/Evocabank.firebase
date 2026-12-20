@@ -120,6 +120,7 @@ function Anhat() {
                         <img className="w-[550px] rounded-[30px]" src={page.Visainfinityimg} alt="" />
                     </div>
                 </div>
+                <br /><br />
             </main>
         </>
     );
