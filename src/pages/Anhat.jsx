@@ -96,6 +96,11 @@ function Anhat() {
                         {page.titleEvocaTOUCH}
                     </p>
                 </div>
+                <div>
+                    <button>
+                        {page.btnEvocaONLINE}
+                    </button>
+                </div>
             </section>
         </>
     );
