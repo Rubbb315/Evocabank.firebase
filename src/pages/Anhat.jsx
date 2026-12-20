@@ -121,13 +121,13 @@ function Anhat() {
                     </div>
                 </div>
                 <br /><br />
-                <div>
+                <div className="flex justify-center w-full">
                     <div>
                         <img src={page.Scanimg} alt="" />
                     </div>
                     <div>
                         <div>
-                            <h1>{page.h1scan}</h1>
+                            <h1 className="text-bold text-[35px]">{page.h1scan}</h1>
                             <p>{page.titlescan}</p>
                         </div>
                     </div>
