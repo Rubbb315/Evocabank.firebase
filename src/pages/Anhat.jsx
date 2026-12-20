@@ -126,7 +126,10 @@ function Anhat() {
                         <img src={page.Scanimg} alt="" />
                     </div>
                     <div>
-                        
+                        <div>
+                            <h1>{page.h1scan}</h1>
+                            
+                        </div>
                     </div>
                 </div>
             </main>
