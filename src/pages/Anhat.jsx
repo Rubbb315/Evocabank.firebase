@@ -117,7 +117,7 @@ function Anhat() {
                         </button>
                     </div>
                     <div>
-                        <img src="" alt="" />
+                        <img className="w-[550px] rounded-[30px]" src={page.Visainfinityimg} alt="" />
                     </div>
                 </div>
             </main>
