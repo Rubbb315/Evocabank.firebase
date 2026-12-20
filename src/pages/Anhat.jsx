@@ -1,0 +1,77 @@
+import { useEffect, useState } from "react";
+import { db } from "../firebase";
+import { doc, getDoc } from "firebase/firestore";
+import { Link } from "react-router-dom";
+
+function Anhat() {
+    const [page, setPage] = useState(null);
+
+    useEffect(() => {
+        async function getPage() {
+            const docRef = doc(db, "pages", "anhat");
+            const docSnap = await getDoc(docRef);
+
+            if (docSnap.exists()) {
+                setPage(docSnap.data());
+            }
+        }
+
+        getPage();
+    }, []);
+
+    if (!page) {
+        return <h1>Loading...</h1>;
+    }
+
+    return (
+        <>
+            <header className="flex justify-evenly w-full pt-[10px]">
+                <div className="flex gap-[30px] font-bold">
+                    <Link className="transition duration-[0.5s] hover:text-gray-300" to="/">
+                        {page.titleAnhat}
+                    </Link>
+                    <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Biznes">
+                        {page.titleBiznes}
+                    </Link>
+                    <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Mermasin">
+                        {page.titleMermasin}
+                    </Link>
+                    <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleAV}</p>
+                    <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleNorutyunner}</p>
+                    <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleBlog}</p>
+                    <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleKariera}</p>
+                </div>
+                <div className="flex gap-[30px]">
+                    <select>
+                        <option value="">
+                            {page.selectAH}
+                        </option>
+                        <option value="">
+                            {page.optionVarkavorum}
+                        </option>
+                        <option value="">
+                            {page.optionUrish}
+                        </option>
+                        <option value="">
+                            {page.optionUrish2}
+                        </option>
+                    </select>
+                    <select>
+                        <option value="">
+                            {page.selectHK}
+                        </option>
+                    </select>
+                </div>
+            </header>
+            <section>
+                <div>
+                    <h1 className="text-[40px] uppercase ">
+                        {page.h1evoca}
+                    </h1>
+                </div>
+            </section>
+        </>
+    );
+}
+
+export default Anhat;
