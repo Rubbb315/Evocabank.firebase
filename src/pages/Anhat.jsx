@@ -170,6 +170,9 @@ function Anhat() {
                         <p className="whitespace-pre-line">
                             {page.parcaclassic}
                         </p>
+                        <button className="text-white font-bold bg-[#6400cd] w-[180px] rounded-[30px] p-[10px]">
+                            {page.btnmanramasn}
+                        </button>
                     </div>
                 </div>
             </main>
