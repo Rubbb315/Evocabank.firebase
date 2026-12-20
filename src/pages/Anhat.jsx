@@ -132,7 +132,9 @@ function Anhat() {
                         </div>
                         <div>
                             <img src={page.QRCODEimg} alt="" />
-                            <button></button>
+                            <button>
+                                {page.btniaurish}
+                            </button>
                         </div>
                     </div>
                 </div>
