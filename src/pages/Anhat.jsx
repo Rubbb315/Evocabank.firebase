@@ -63,13 +63,14 @@ function Anhat() {
                     </select>
                 </div>
             </header>
+            <br /><br />
             <section>
                 <div>
                     <h1 className="text-[40px] uppercase text-purple-500">
                         {page.h1evoca}
                     </h1>
                 </div>
-                <div>
+                <div className="text-[20px] font-bold flex gap-[20px]">
                     <p>
                         {page.titleVarker}
                     </p>
