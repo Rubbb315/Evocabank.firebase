@@ -147,7 +147,12 @@ function Anhat() {
                                 {page.titleunionpay}
                             </p>
                         </div>
-                        <img src={page.evocaqartimg} alt="" />
+                        <div>
+                            <img src={page.evocaqartimg} alt="" />
+                            <p className="text-center">
+                                {page.titlearcaclassic}
+                            </p>
+                        </div>
                         <img src={page.minigiftqart} alt="" />
                     </div>
                     <div>
