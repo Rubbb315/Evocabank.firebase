@@ -65,7 +65,7 @@ function Anhat() {
             </header>
             <section>
                 <div>
-                    <h1 className="text-[40px] uppercase ">
+                    <h1 className="text-[40px] uppercase text-purple-500">
                         {page.h1evoca}
                     </h1>
                 </div>
