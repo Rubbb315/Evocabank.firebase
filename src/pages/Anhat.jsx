@@ -91,6 +91,9 @@ function Anhat() {
                     <p>
                         {page.titleEvocaSALARY}
                     </p>
+                    <p>
+                        {page.titleEvocaTOUCH}
+                    </p>
                 </div>
             </section>
         </>
