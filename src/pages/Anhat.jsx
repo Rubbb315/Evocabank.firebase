@@ -131,7 +131,8 @@ function Anhat() {
                             <p className="text-[15px] whitespace-pre-line">{page.titlescan}</p>
                         </div>
                         <div>
-                            
+                            <img src={page.QRCODEimg} alt="" />
+                            <button></button>
                         </div>
                     </div>
                 </div>
