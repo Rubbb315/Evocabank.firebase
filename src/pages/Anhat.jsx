@@ -79,6 +79,9 @@ function Anhat() {
                     <p>
                         {page.titleAvandner}
                     </p>
+                    <p>
+                        {page.titleHashivner}
+                    </p>
                 </div>
             </section>
         </>
