@@ -112,7 +112,9 @@ function Biznes() {
                 </div>
 
                 <div>
-                    <i></i>
+                    <Link to="/">
+                        <i className="fa fa-home"></i>
+                    </Link>
                 </div>
             </main>
         </>
