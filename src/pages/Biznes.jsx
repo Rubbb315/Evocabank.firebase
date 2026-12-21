@@ -134,6 +134,7 @@ function Biznes() {
                         {page.h1biznesvarker}
                     </h1>
                 </div>
+                <br /><br />
             </main>
         </>
     );
