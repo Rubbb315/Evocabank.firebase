@@ -176,9 +176,9 @@ function Anhat() {
                     </div>
                 </div>
                 <div className="bg-[#6400cd] w-full h-[75vh]">
-                    <div>
-                        <img src={page.macbookimg} alt="" />
-                        <img src={page.phoneimg} alt="" />
+                    <div className="flex gap-[50px]">
+                        <img className="border-[3px] border-black rounded-[30px] " src={page.macbookimg} alt="" />
+                        <img className="border-[3px] border-black rounded-[30px] " src={page.phoneimg} alt="" />
                     </div>
                 </div>
             </main>
