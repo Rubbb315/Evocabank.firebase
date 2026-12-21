@@ -263,6 +263,9 @@ function Anhat() {
                     <p>
                         {page.titlebajneterer}
                     </p>
+                    <p>
+                        {page.hashvetutyunner}
+                    </p>
                 </div>
                 <div>
 
