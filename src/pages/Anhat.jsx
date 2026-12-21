@@ -103,7 +103,7 @@ function Anhat() {
                 </div>
             </section>
             <br />
-            <main>
+            <main className="flex flex-col justify-center w-full">
                 <div className="flex justify-around items-center bg-black w-full h-[80vh] rounded-bl-[150px]">
                     <div className="flex flex-col gap-[30px]">
                         <h1 className="text-white text-[40px] font-bold">
