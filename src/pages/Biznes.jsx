@@ -147,7 +147,7 @@ function Biznes() {
                             {page.title1}
                         </p>
                         <div>
-                            <div>
+                            <div className="flex flex-col">
                                 <p className="text-[15px] text-gray-500">
                                     {page.minchev}
                                 </p>
@@ -156,9 +156,16 @@ function Biznes() {
                                 </h1>
                             </div>
                             <div>
-
+                                <p className="text-[15px] text-gray-500">
+                                    {page.minchev}
+                                </p>
+                                <h1 className="text-[35px] text-[#6400cd] font-bold">
+                                    {page.pox1}
+                                </h1>
                             </div>
-                            <h1></h1>
+                            <h1 className="text-[35px] text-[#6400cd] font-bold">
+                                {page.tokosner}
+                            </h1>
                         </div>
                     </div>
                 </div>
