@@ -116,7 +116,9 @@ function Biznes() {
                         <i className="fa fa-home"></i>
                     </Link>
                     <p>|</p>
-                    
+                    <p>
+                        {biznestext}
+                    </p>
                 </div>
             </main>
         </>
