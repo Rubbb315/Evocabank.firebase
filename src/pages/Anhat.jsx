@@ -212,7 +212,7 @@ function Anhat() {
                             </div>
                         </div>
                         <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
-                            <img src={page.imgbestAI} alt="" />
+                            <img className="rounded-t-[30px]" src={page.imgbestAI} alt="" />
                         </div>
                         <div>
 
