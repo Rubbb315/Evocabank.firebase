@@ -237,8 +237,8 @@ function Anhat() {
                 </div>
             </main>
             <br /><br />
-            <footer>
-                
+            <footer className="bg-white w-full h-[80vh]">
+
             </footer>
         </>
     );
