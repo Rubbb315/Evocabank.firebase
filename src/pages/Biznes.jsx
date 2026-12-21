@@ -146,7 +146,7 @@ function Biznes() {
                         <p className="whitespace-pre-line">
                             {page.title1}
                         </p>
-                        <div>
+                        <div className="flex gap-[50px] items-center">
                             <div className="flex flex-col">
                                 <p className="text-[15px] text-gray-500">
                                     {page.minchev}
@@ -167,6 +167,9 @@ function Biznes() {
                                 {page.tokosner}
                             </h1>
                         </div>
+                        <button className="bg-gray-300 p-[10px] rounded-[30px] text-[#6400cd] w-[150px]">
+                            {page.manramasn}
+                        </button>
                     </div>
                 </div>
             </main>
