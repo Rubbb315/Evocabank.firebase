@@ -124,6 +124,9 @@ function Biznes() {
                         {page.titlevarker}
                     </p>
                     <p>|</p>
+                    <p>
+                        {page.titlebiznesvarkerr}
+                    </p>
                 </div>
             </main>
         </>
