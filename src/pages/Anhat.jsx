@@ -199,6 +199,17 @@ function Anhat() {
                             {page.btnbolornorutyunner}
                         </button>
                     </div>
+                    <div>
+                        <div>
+
+                        </div>
+                        <div>
+
+                        </div>
+                        <div>
+                            
+                        </div>
+                    </div>
                 </div>
             </main>
         </>
