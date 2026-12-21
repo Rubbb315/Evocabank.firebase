@@ -260,6 +260,9 @@ function Anhat() {
                     <p>
                         {page.titlexekavarutyun}
                     </p>
+                    <p>
+                        {page.titlebajneterer}
+                    </p>
                 </div>
                 <div>
 
