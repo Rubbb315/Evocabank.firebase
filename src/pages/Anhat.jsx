@@ -211,8 +211,8 @@ function Anhat() {
                                 </p>
                             </div>
                         </div>
-                        <div>
-
+                        <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
+                            <img src={page.imgbestAI} alt="" />
                         </div>
                         <div>
 
