@@ -222,7 +222,8 @@ function Anhat() {
                                 </p>
                             </div>
                         </div>
-                        <div>
+                        <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
+                            <img className="rounded-t-[30px]" src={page.imgbestdigitalbank} alt="" />
 
                         </div>
                     </div>
