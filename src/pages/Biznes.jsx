@@ -103,7 +103,10 @@ function Biznes() {
                     </button>
                 </div>
             </section>
-            <br />
+            <br /><br />
+            <main>
+                
+            </main>
         </>
     );
 }
