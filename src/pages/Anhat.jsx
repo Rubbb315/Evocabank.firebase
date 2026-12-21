@@ -191,7 +191,7 @@ function Anhat() {
                     </div>
                 </div>
                 <div className="flex flex-col justify-center items-center bg-gray-300 w-full h-[90vh] rounded-b-[150px]">
-                    <div className="flex justify-between p-[30px]">
+                    <div className="flex gap-[200px] p-[30px]">
                         <h1 className="font-bold text-[40px]">
                             {page.h1verjinnorutyunner}
                         </h1>
@@ -213,8 +213,13 @@ function Anhat() {
                         </div>
                         <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
                             <img className="rounded-t-[30px]" src={page.imgbestAI} alt="" />
-                            <div>
-                                
+                            <div className="flex flex-col gap-[20px] pl-[10px]">
+                                <h1 className="font-bold text-[20px]">
+                                    {page.titleAIbest}
+                                </h1>
+                                <p className="text-gray-500">
+                                    {page.titledata2}
+                                </p>
                             </div>
                         </div>
                         <div>
