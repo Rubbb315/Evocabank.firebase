@@ -195,6 +195,9 @@ function Anhat() {
                         <h1 className="font-bold text-[40px]">
                             {page.h1verjinnorutyunner}
                         </h1>
+                        <button className="">
+                            {page.btnbolornorutyunner}
+                        </button>
                     </div>
                 </div>
             </main>
