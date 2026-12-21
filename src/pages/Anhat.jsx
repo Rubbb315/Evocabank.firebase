@@ -190,6 +190,9 @@ function Anhat() {
                         <img src={page.urishQRCODEimg} alt="" />
                     </div>
                 </div>
+                <div>
+                    
+                </div>
             </main>
         </>
     );
