@@ -184,7 +184,9 @@ function Anhat() {
                         <h1>
                             {page.h1banking}
                         </h1>
-                        
+                        <p>
+                            {page.titlebankingtext}
+                        </p>
                     </div>
                 </div>
             </main>
