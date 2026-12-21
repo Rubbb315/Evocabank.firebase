@@ -191,7 +191,7 @@ function Anhat() {
                     </div>
                 </div>
                 <div className="bg-gray-300 w-full h-[90vh] rounded-b-[150px]">
-                    <div>
+                    <div className="flex justify-between p-[30px]">
                         <h1 className="font-bold text-[40px]">
                             {page.h1verjinnorutyunner}
                         </h1>
