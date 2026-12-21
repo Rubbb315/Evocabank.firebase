@@ -200,8 +200,8 @@ function Anhat() {
                         </button>
                     </div>
                     <div>
-                        <div>
-                            <img src={} alt="" />
+                        <div className="bg-white w-[438.5px] h-[500px]">
+                            <img src={page.imgpremiumbank} alt="" />
                         </div>
                         <div>
 
