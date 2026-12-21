@@ -103,10 +103,10 @@ function Biznes() {
                     </button>
                 </div>
             </section>
-            <br /><br />
+            <br />
             <main>
-                <div>
-                    <p className="">
+                <div className="bg-[#6400cd] w-full h-[10vh]">
+                    <p className="text-white font-bold text-[20px] bg-[#5000cd]">
                         {page.titlebiznesvarker}
                     </p>
                 </div>
