@@ -200,9 +200,9 @@ function Anhat() {
                         </button>
                     </div>
                     <div>
-                        <div className="rounded-[30px] bg-white w-[438.5px] h-[500px]">
+                        <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
                             <img className="rounded-t-[30px]" src={page.imgpremiumbank} alt="" />
-                            <div>
+                            <div className="flex flex-col gap-[20px] pl-[10px]">
                                 <h1 className="font-bold text-[20px]">
                                     {page.titlepremiumeb}
                                 </h1>
