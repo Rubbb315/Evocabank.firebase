@@ -110,6 +110,10 @@ function Biznes() {
                         {page.titlebiznesvarker}
                     </p>
                 </div>
+
+                <div>
+                    <i></i>
+                </div>
             </main>
         </>
     );
