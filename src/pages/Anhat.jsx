@@ -292,6 +292,9 @@ function Anhat() {
                     <p>
                         {page.titlegaxtniutyanq}
                     </p>
+                    <p>
+                        {page.titlefinshinarar}
+                    </p>
                 </div>
             </footer>
         </>
