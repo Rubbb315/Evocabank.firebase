@@ -123,7 +123,8 @@ function Biznes() {
                     <p>
                         {page.titlevarker}
                     </p>
-                </div>g
+                    <p>|</p>
+                </div>
             </main>
         </>
     );
