@@ -276,7 +276,7 @@ function Anhat() {
                         {page.titleogtarvoxguyq}
                     </p>
                 </div>
-                <div>
+                <div className="flex flex-col gap-[30px]">
                     <p><b>
                         {page.titleogtakarhxumner}
                     </b></p>
