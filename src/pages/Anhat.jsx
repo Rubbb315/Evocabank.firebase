@@ -181,12 +181,13 @@ function Anhat() {
                         <img className="border-[3px] border-black rounded-[30px] " src={page.phoneimg} alt="" />
                     </div>
                     <div>
-                        <h1>
+                        <h1 className="font-bold text-[40px] text-white">
                             {page.h1banking}
                         </h1>
-                        <p>
+                        <p className="text-white whitespace-pre-line text-[20px]">
                             {page.titlebankingtext}
                         </p>
+                        <img src="" alt="" />
                     </div>
                 </div>
             </main>
