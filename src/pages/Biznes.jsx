@@ -110,8 +110,8 @@ function Biznes() {
                         {page.titlebiznesvarker}
                     </p>
                 </div>
-
-                <div>
+                <br />
+                <div className="flex gap-[20px] pl-[50px]">
                     <Link to="/">
                         <i className="fa fa-home"></i>
                     </Link>
