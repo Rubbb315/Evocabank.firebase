@@ -238,7 +238,7 @@ function Anhat() {
             </main>
             <br /><br />
             <footer className="bg-white w-full h-[80vh]">
-                <div>
+                <div className="flex flex-col gap-[30px]">
                     <h1 className="uppercase text-[40px] text-[#6400cd]">
                         {page.h1evocabank}
                     </h1>
@@ -251,7 +251,9 @@ function Anhat() {
                     <img className="w-[150px]" src={page.imgITA} alt="" />
                 </div>
                 <div>
-
+                    <p><b>
+                        
+                    </b></p>
                 </div>
                 <div>
 
