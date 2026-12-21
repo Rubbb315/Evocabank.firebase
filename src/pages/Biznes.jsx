@@ -147,7 +147,13 @@ function Biznes() {
                             {page.title1}
                         </p>
                         <div>
-                            
+                            <div>
+                                
+                            </div>
+                            <div>
+
+                            </div>
+                            <h1></h1>
                         </div>
                     </div>
                 </div>
