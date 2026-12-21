@@ -236,6 +236,10 @@ function Anhat() {
                     </div>
                 </div>
             </main>
+            <br /><br />
+            <footer>
+                
+            </footer>
         </>
     );
 }
