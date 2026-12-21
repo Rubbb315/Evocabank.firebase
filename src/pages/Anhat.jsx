@@ -66,7 +66,7 @@ function Anhat() {
             <br />
             <section className="flex w-full justify-evenly h-full items-center">
                 <div>
-                    <h1 className="text-[40px] uppercase text-purple-500">
+                    <h1 className="text-[40px] font-bold uppercase text-purple-500">
                         {page.h1evoca}
                     </h1>
                 </div>

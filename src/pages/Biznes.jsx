@@ -67,7 +67,7 @@ function Biznes() {
             <br />
             <section className="flex w-full justify-evenly h-full items-center">
                 <div>
-                    <h1 className="text-[40px] uppercase text-purple-500">
+                    <h1 className="font-bold text-[40px] uppercase text-purple-500">
                         {page.h1evoca}
                     </h1>
                 </div>
@@ -130,7 +130,7 @@ function Biznes() {
                 </div>
                 <br />
                 <div>
-                    <h1 className="text-[40px] font-bold pl-[50px]">
+                    <h1 className="text-[40px] font-bold pl-[50px]  ">
                         {page.h1biznesvarker}
                     </h1>
                 </div>
