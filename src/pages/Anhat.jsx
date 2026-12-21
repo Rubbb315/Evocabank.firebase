@@ -252,7 +252,7 @@ function Anhat() {
                 </div>
                 <div>
                     <p><b>
-                        
+                        {page.titlebankimasin}
                     </b></p>
                 </div>
                 <div>
