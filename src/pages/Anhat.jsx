@@ -264,7 +264,7 @@ function Anhat() {
                         {page.titlebajneterer}
                     </p>
                     <p>
-                        {page.hashvetutyunner}
+                        {page.titlehashvetutyunner}
                     </p>
                 </div>
                 <div>
