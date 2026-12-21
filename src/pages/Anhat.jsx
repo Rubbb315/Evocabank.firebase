@@ -306,6 +306,9 @@ function Anhat() {
                     <p>
                         {page.titlepahatuper}
                     </p>
+                    <p>
+                        {page.titlehachaxharcer}
+                    </p>
                 </div>
             </footer>
         </>
