@@ -238,7 +238,11 @@ function Anhat() {
             </main>
             <br /><br />
             <footer className="bg-white w-full h-[80vh]">
-
+                <div>
+                    <h1>
+                        {page.h1evocabank}
+                    </h1>
+                </div>
             </footer>
         </>
     );
