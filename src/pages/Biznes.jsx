@@ -140,12 +140,15 @@ function Biznes() {
                         <img src={page.img1} alt="" />
                     </div>
                     <div>
-                        <h1>
+                        <h1 className="font-bold text-[30px]">
                             {page.h11}
                         </h1>
-                        <p>
-                            {page.p1}
+                        <p className="whitespace-pre-line">
+                            {page.title1}
                         </p>
+                        <div>
+                            
+                        </div>
                     </div>
                 </div>
             </main>
