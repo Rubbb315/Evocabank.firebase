@@ -105,7 +105,11 @@ function Biznes() {
             </section>
             <br /><br />
             <main>
-                
+                <div>
+                    <p className="">
+                        {page.titlebiznesvarker}
+                    </p>
+                </div>
             </main>
         </>
     );
