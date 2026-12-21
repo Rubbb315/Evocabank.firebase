@@ -289,6 +289,9 @@ function Anhat() {
                     <p>
                         {page.titlekargavorum}
                     </p>
+                    <p>
+                        {page.titlegaxtniutyanq}
+                    </p>
                 </div>
             </footer>
         </>
