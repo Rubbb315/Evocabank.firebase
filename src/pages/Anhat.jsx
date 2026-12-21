@@ -250,7 +250,7 @@ function Anhat() {
                     </p>
                     <img className="w-[150px]" src={page.imgITA} alt="" />
                 </div>
-                <div>
+                <div className="flex flex-col gap-[30px]">
                     <p><b>
                         {page.titlebankimasin}
                     </b></p>
@@ -277,7 +277,7 @@ function Anhat() {
                     </p>
                 </div>
                 <div>
-
+                    
                 </div>
             </footer>
         </>
