@@ -117,8 +117,9 @@ function Biznes() {
                     </Link>
                     <p>|</p>
                     <p>
-                        {biznestext}
+                        {page.biznestext}
                     </p>
+                    <p>|</p>
                 </div>
             </main>
         </>
