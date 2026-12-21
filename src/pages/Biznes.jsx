@@ -128,6 +128,7 @@ function Biznes() {
                         {page.titlebiznesvarkerr}
                     </p>
                 </div>
+                <br />
             </main>
         </>
     );
