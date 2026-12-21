@@ -237,7 +237,7 @@ function Anhat() {
                 </div>
             </main>
             <br /><br />
-            <footer className="flex bg-white w-full h-[80vh]">
+            <footer className="flex justify-evenly items-center bg-white w-full h-[60vh]">
                 <div className="flex flex-col gap-[30px]">
                     <h1 className="uppercase text-[40px] text-[#6400cd]">
                         {page.h1evocabank}
@@ -296,7 +296,7 @@ function Anhat() {
                         {page.titlefinshinarar}
                     </p>
                 </div>
-                <div>
+                <div className="flex flex-col gap-[30px]">
                     <p><b>
                         {page.titleaylhxumner}
                     </b></p>
@@ -311,6 +311,9 @@ function Anhat() {
                     </p>
                 </div>
             </footer>
+            <section>
+                
+            </section>
         </>
     );
 }
