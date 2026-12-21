@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { db } from "../firebase";
 import { doc, getDoc } from "firebase/firestore";
+import { Link } from "react-router-dom";
+
 
 function Biznes() {
     const [page, setPage] = useState(null);
