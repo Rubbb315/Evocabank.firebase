@@ -190,7 +190,7 @@ function Anhat() {
                         <img src={page.urishQRCODEimg} alt="" />
                     </div>
                 </div>
-                <div className="bg-gray-300 w-full h-[90vh] rounded-b-[150px]">
+                <div className="flex flex-col justify-center items-center bg-gray-300 w-full h-[90vh] rounded-b-[150px]">
                     <div className="flex justify-between p-[30px]">
                         <h1 className="font-bold text-[40px]">
                             {page.h1verjinnorutyunner}
@@ -199,7 +199,7 @@ function Anhat() {
                             {page.btnbolornorutyunner}
                         </button>
                     </div>
-                    <div>
+                    <div className="flex gap-[30px]">
                         <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
                             <img className="rounded-t-[30px]" src={page.imgpremiumbank} alt="" />
                             <div className="flex flex-col gap-[20px] pl-[10px]">
@@ -213,6 +213,9 @@ function Anhat() {
                         </div>
                         <div className="rounded-[30px] bg-white w-[438.5px] h-[450px]">
                             <img className="rounded-t-[30px]" src={page.imgbestAI} alt="" />
+                            <div>
+                                
+                            </div>
                         </div>
                         <div>
 
