@@ -190,8 +190,10 @@ function Anhat() {
                         <img src={page.urishQRCODEimg} alt="" />
                     </div>
                 </div>
-                <div>
-                    
+                <div className="bg-gray-300 w-full h-[90vh]">
+                    <div>
+                        <h1>Վերջին նորությունները</h1>
+                    </div>
                 </div>
             </main>
         </>
