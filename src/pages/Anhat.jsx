@@ -248,6 +248,7 @@ function Anhat() {
                     <p className="whitespace-pre-line font-bold">
                         {page.titlehskoxutyun}
                     </p>
+                    <img className="w-[150px]" src={page.imgITA} alt="" />
                 </div>
                 <div>
 
