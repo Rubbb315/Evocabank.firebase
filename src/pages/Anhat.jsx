@@ -190,9 +190,11 @@ function Anhat() {
                         <img src={page.urishQRCODEimg} alt="" />
                     </div>
                 </div>
-                <div className="bg-gray-300 w-full h-[90vh]">
+                <div className="bg-gray-300 w-full h-[90vh] rounded-b-[150px]">
                     <div>
-                        <h1>Վերջին նորությունները</h1>
+                        <h1 className="font-bold text-[40px]">
+                            {page.h1verjinnorutyunner}
+                        </h1>
                     </div>
                 </div>
             </main>
