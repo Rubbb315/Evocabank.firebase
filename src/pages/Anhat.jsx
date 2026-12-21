@@ -257,6 +257,9 @@ function Anhat() {
                     <p>
                         {page.titlemermasin}
                     </p>
+                    <p>
+                        {page.titlexekavarutyun}
+                    </p>
                 </div>
                 <div>
 
