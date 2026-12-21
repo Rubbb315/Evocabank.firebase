@@ -226,10 +226,10 @@ function Anhat() {
                             <img className="rounded-t-[30px]" src={page.imgbestdigitalbank} alt="" />
                             <div className="flex flex-col gap-[20px] pl-[10px]">
                                 <h1 className="font-bold text-[20px]">
-                                    {page.titleAIbest}
+                                    {page.titlelavaguynbank}
                                 </h1>
                                 <p className="text-gray-500">
-                                    {page.titledata2}
+                                    {page.titledata3}
                                 </p>
                             </div>
                         </div>
