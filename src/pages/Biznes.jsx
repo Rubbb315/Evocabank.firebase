@@ -130,7 +130,9 @@ function Biznes() {
                 </div>
                 <br />
                 <div>
-                    
+                    <h1>
+                        {h1biznesvarker}
+                    </h1>
                 </div>
             </main>
         </>
