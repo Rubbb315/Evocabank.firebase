@@ -298,8 +298,11 @@ function Anhat() {
                 </div>
                 <div>
                     <p><b>
-                    
+                        {page.titleaylhxumner}
                     </b></p>
+                    <p>
+                        {page.titleevocaonline}
+                    </p>
                 </div>
             </footer>
         </>
