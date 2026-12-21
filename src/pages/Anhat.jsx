@@ -176,7 +176,10 @@ function Anhat() {
                     </div>
                 </div>
                 <div className="bg-[#6400cd] w-full h-[75vh]">
-
+                    <div>
+                        <img src={page.macbookimg} alt="" />
+                        <img src={page.phoneimg} alt="" />
+                    </div>
                 </div>
             </main>
         </>
