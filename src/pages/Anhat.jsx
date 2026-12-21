@@ -280,6 +280,9 @@ function Anhat() {
                     <p><b>
                         {page.titleogtakarhxumner}
                     </b></p>
+                    <p className="whitespace-pre-line">
+                        {page.titlehachaxordiiravunq}
+                    </p>
                 </div>
             </footer>
         </>
