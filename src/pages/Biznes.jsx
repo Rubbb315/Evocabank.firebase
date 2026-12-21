@@ -148,7 +148,12 @@ function Biznes() {
                         </p>
                         <div>
                             <div>
-                                
+                                <p className="text-[15px] text-gray-500">
+                                    {page.minchev}
+                                </p>
+                                <h1 className="text-[35px] text-[#6400cd] font-bold">
+                                    {page.amis1}
+                                </h1>
                             </div>
                             <div>
 
