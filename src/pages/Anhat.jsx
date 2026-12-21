@@ -277,7 +277,9 @@ function Anhat() {
                     </p>
                 </div>
                 <div>
-                    <p><b></b></p>
+                    <p><b>
+                        {page.titleogtakarhxumner}
+                    </b></p>
                 </div>
             </footer>
         </>
