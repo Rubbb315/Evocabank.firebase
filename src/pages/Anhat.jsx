@@ -312,7 +312,9 @@ function Anhat() {
                 </div>
             </footer>
             <section>
-                
+                <p>
+                    {page.verjintext}
+                </p>
             </section>
         </>
     );
