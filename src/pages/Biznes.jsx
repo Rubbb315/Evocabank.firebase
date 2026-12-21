@@ -143,6 +143,9 @@ function Biznes() {
                         <h1>
                             {page.h11}
                         </h1>
+                        <p>
+                            {page.p1}
+                        </p>
                     </div>
                 </div>
             </main>
