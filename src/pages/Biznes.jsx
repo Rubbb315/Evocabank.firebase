@@ -120,7 +120,10 @@ function Biznes() {
                         {page.biznestext}
                     </p>
                     <p>|</p>
-                </div>
+                    <p>
+                        {page.titlevarker}
+                    </p>
+                </div>g
             </main>
         </>
     );
