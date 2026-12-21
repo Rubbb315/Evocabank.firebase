@@ -105,8 +105,8 @@ function Biznes() {
             </section>
             <br />
             <main>
-                <div className="bg-[#6400cd] w-full h-[10vh]">
-                    <p className="text-white font-bold text-[20px] bg-[#5000cd]">
+                <div className="text-center bg-[#6400cd] w-full h-[10vh]">
+                    <p className="text-white font-bold text-[20px] bg-[#5000cd] h-[10vh] w-[15%]">
                         {page.titlebiznesvarker}
                     </p>
                 </div>
