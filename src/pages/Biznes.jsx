@@ -135,6 +135,9 @@ function Biznes() {
                     </h1>
                 </div>
                 <br /><br />
+                <div>
+                    
+                </div>
             </main>
         </>
     );
