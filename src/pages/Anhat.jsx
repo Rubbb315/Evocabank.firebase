@@ -180,6 +180,12 @@ function Anhat() {
                         <img className="border-[3px] border-black rounded-[30px] " src={page.macbookimg} alt="" />
                         <img className="border-[3px] border-black rounded-[30px] " src={page.phoneimg} alt="" />
                     </div>
+                    <div>
+                        <h1>
+                            {page.h1banking}
+                        </h1>
+                        
+                    </div>
                 </div>
             </main>
         </>
