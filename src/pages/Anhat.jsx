@@ -202,18 +202,20 @@ function Anhat() {
                     <div>
                         <div className="rounded-[30px] bg-white w-[438.5px] h-[500px]">
                             <img className="rounded-t-[30px]" src={page.imgpremiumbank} alt="" />
-                            <h1 className="font-bold text-[20px]">
-                                {page.titlepremiumeb}
-                            </h1>
-                            <p className="text-gray">
-                                {page.titledata}
-                            </p>
+                            <div>
+                                <h1 className="font-bold text-[20px]">
+                                    {page.titlepremiumeb}
+                                </h1>
+                                <p className="text-gray-500">
+                                    {page.titledata}
+                                </p>
+                            </div>
                         </div>
                         <div>
 
                         </div>
                         <div>
-                            
+
                         </div>
                     </div>
                 </div>
