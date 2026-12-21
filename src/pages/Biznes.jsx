@@ -130,8 +130,8 @@ function Biznes() {
                 </div>
                 <br />
                 <div>
-                    <h1>
-                        {h1biznesvarker}
+                    <h1 className="text-[40px] font-bold pl-[50px]">
+                        {page.h1biznesvarker}
                     </h1>
                 </div>
             </main>
