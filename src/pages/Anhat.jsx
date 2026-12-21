@@ -303,6 +303,9 @@ function Anhat() {
                     <p>
                         {page.titleevocaonline}
                     </p>
+                    <p>
+                        {page.titlepahatuper}
+                    </p>
                 </div>
             </footer>
         </>
