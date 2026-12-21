@@ -175,19 +175,19 @@ function Anhat() {
                         </button>
                     </div>
                 </div>
-                <div className="bg-[#6400cd] w-full h-[75vh]">
+                <div className="flex items-center justify-around bg-[#6400cd] w-full h-[75vh]">
                     <div className="flex gap-[50px]">
                         <img className="border-[3px] border-black rounded-[30px] " src={page.macbookimg} alt="" />
                         <img className="border-[3px] border-black rounded-[30px] " src={page.phoneimg} alt="" />
                     </div>
-                    <div>
+                    <div className="flex flex-col items-start gap-[30px]">
                         <h1 className="font-bold text-[40px] text-white">
                             {page.h1banking}
                         </h1>
                         <p className="text-white whitespace-pre-line text-[20px]">
                             {page.titlebankingtext}
                         </p>
-                        <img src="" alt="" />
+                        <img src={page.urishQRCODEimg} alt="" />
                     </div>
                 </div>
             </main>
