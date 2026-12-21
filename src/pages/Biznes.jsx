@@ -136,7 +136,9 @@ function Biznes() {
                 </div>
                 <br /><br />
                 <div>
-                    
+                    <div>
+                        <img src={img1} alt="" />
+                    </div>
                 </div>
             </main>
         </>
