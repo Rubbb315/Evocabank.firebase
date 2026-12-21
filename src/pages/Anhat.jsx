@@ -311,8 +311,8 @@ function Anhat() {
                     </p>
                 </div>
             </footer>
-            <section>
-                <p>
+            <section className="bg-gray-300 w-full flex items-center h-[20vh] justify-center">
+                <p className="whitespace-pre-line text-gray text-center">
                     {page.verjintext}
                 </p>
             </section>
