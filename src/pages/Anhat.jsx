@@ -242,12 +242,18 @@ function Anhat() {
                     <h1 className="uppercase text-[40px] text-[#6400cd]">
                         {page.h1evocabank}
                     </h1>
+                    <p className="whitespace-pre-line">
+                        {page.titlelocation}
+                    </p>
+                    <p>
+                        {page.titlehskoxutyun}
+                    </p>
                 </div>
                 <div>
 
                 </div>
                 <div>
-                    
+
                 </div>
             </footer>
         </>
