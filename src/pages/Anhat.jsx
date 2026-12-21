@@ -237,7 +237,7 @@ function Anhat() {
                 </div>
             </main>
             <br /><br />
-            <footer className="bg-white w-full h-[80vh]">
+            <footer className="flex bg-white w-full h-[80vh]">
                 <div className="flex flex-col gap-[30px]">
                     <h1 className="uppercase text-[40px] text-[#6400cd]">
                         {page.h1evocabank}
@@ -254,6 +254,9 @@ function Anhat() {
                     <p><b>
                         {page.titlebankimasin}
                     </b></p>
+                    <p>
+                        {page.titlemermasin}
+                    </p>
                 </div>
                 <div>
 
