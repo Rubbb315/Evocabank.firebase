@@ -159,8 +159,8 @@ function Mermasin() {
                     </p>
                 </div>
                 <br /><br />
-                <div>
-                    <h1>
+                <div className="pl-[50px]">
+                    <h1 className="text-[40px] font-bold">
                         {page.h1bajneterer}
                     </h1>
                 </div>
