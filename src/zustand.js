@@ -6,6 +6,10 @@ const useState = create((set) => ({
             (item) => item.id === product.id
         )
 
-        
+        if(exists){
+            return{
+                
+            }
+        }
     })
 }))
