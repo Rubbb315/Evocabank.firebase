@@ -135,8 +135,8 @@ function Biznes() {
                     <h1 className="text-[40px] font-bold pl-[50px]  ">
                         {page.h1biznesvarker}
                     </h1>
-                    <Link to="/favorites">
-                        sd
+                    <Link className="text-[20px] font-bold" to="/favorites">
+                        Favorites
                     </Link>
                 </div>
                 <br /><br /><br />
