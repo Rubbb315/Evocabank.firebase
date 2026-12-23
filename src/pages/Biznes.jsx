@@ -344,8 +344,6 @@ function Biznes() {
                                     id: "biznes-img4",
                                     image: page.img4,
                                     title: page.h14,
-                                    price: page.pox4,
-                                    months: page.amis4
                                 })}
                                 className="absolute top-2 right-2"
                             >
@@ -536,8 +534,6 @@ function Biznes() {
                                     id: "biznes-img8",
                                     image: page.img8,
                                     title: page.h18,
-                                    price: page.pox8,
-                                    months: page.amis8
                                 })}
                                 className="absolute top-2 right-2"
                             >
