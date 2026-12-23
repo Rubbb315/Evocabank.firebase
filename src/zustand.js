@@ -9,7 +9,7 @@ const useState = create((set) => ({
         if (exists) {
             return {
                 favorites: state.favorites.filter(
-                    
+                    (item) => item.id !== product.id
                 )
             }
         }
