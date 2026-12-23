@@ -106,9 +106,12 @@ function Mermasin() {
             </section>
             <br />
             <main>
-                <div className="w-full bg-[#6400cd] h-[10vh]">
-                    <p className="text-white">
+                <div className="flex items-center w-full bg-[#6400cd] h-[10vh]">
+                    <p className="text-white font-bold">
                         {page.titleyndhanur}
+                    </p>
+                    <p className="text-white font-bold">
+                        {page.titlekarucvacq}
                     </p>
                 </div>
             </main>
