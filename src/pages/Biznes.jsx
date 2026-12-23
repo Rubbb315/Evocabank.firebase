@@ -337,19 +337,19 @@ function Biznes() {
                     </div>
                     <div className="flex w-full justify-center items-center gap-[100px]">
                         <div className="relative">
-                            <img src={page.img1} alt="" />
+                            <img src={page.img4} alt="" />
 
                             <button
                                 onClick={() => toggleFavorites({
-                                    id: "biznes-img1",
-                                    image: page.img1,
-                                    title: page.h11,
-                                    price: page.pox1,
-                                    months: page.amis1
+                                    id: "biznes-img4",
+                                    image: page.img4,
+                                    title: page.h14,
+                                    price: page.pox4,
+                                    months: page.amis4
                                 })}
                                 className="absolute top-2 right-2"
                             >
-                                <i className={`fa fa-heart text-2xl ${isFavorite1 ? "text-red-500" : "text-gray-400"
+                                <i className={`fa fa-heart text-2xl ${isFavorite4 ? "text-red-500" : "text-gray-400"
                                     }`}></i>
                             </button>
                         </div>
