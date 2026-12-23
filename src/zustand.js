@@ -12,10 +12,12 @@ const useState = create((set) => ({
                     (item) => item.id !== product.id
                 )
             }
-        } else{
-            return{
-                
+        } else {
+            return {
+                favorites: [...state.favorites, product]
             }
         }
     })
 }))
+
+export default useState
