@@ -131,20 +131,22 @@ function Biznes() {
                     </p>
                 </div>
                 <br />
-                <div className="flex items-center">
+                <div className="flex items-center justify-around">
                     <h1 className="text-[40px] font-bold pl-[50px]  ">
                         {page.h1biznesvarker}
                     </h1>
-                    <Link className="text-[20px] font-bold" to="/favorites">
+                    <Link className="text-[30px] font-bold text-[#6400cd] hover:underline" to="/favorites">
                         Favorites
                     </Link>
                 </div>
                 <br /><br /><br />
                 <div className="flex flex-col justify-center w-full gap-[100px]">
                     <div className="flex w-full justify-center items-center gap-[100px]">
-                        <div>
-                            <img src={page.img1} alt="" />
-                        </div>
+                            <div className="relative">
+                                <img src={page.img1} alt="" />
+
+                                <button></button>
+                            </div>
                         <div className="flex flex-col gap-[20px]">
                             <h1 className="font-bold text-[30px]">
                                 {page.h11}
