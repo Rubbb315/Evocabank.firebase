@@ -168,8 +168,8 @@ function Mermasin() {
                 <div>
                     <img className="w-[20%]" src={page.imgMareta} alt="" />
                     <div>
-                        <h1>
-                            {page.h1bajneterer}
+                        <h1 className="text-[25px] text-[#6400cd] font-bold hover:underline">
+                            {page.h1Mareta}
                         </h1>
                     </div>
                 </div>
