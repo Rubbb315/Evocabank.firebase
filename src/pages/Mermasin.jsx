@@ -107,8 +107,8 @@ function Mermasin() {
             <br />
             <main>
                 <div className="w-full bg-[#6400cd] h-[10vh]">
-                    <p>
-                        {}
+                    <p className="text-white">
+                        {page.titleyndhanur}
                     </p>
                 </div>
             </main>
