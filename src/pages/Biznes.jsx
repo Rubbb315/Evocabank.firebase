@@ -2,9 +2,11 @@ import { useEffect, useState } from "react";
 import { db } from "../firebase";
 import { doc, getDoc } from "firebase/firestore";
 import { Link } from "react-router-dom";
+import Favorites from "./Favorites";
 
 
 function Biznes() {
+    const favorites = useState
     const [page, setPage] = useState(null);
 
     useEffect(() => {
@@ -23,6 +25,8 @@ function Biznes() {
     if (!page) {
         return <h1>Loading...</h1>;
     }
+
+    const isFavorite = favorites
 
     return (
         <>
@@ -144,8 +148,9 @@ function Biznes() {
                     <div className="flex w-full justify-center items-center gap-[100px]">
                             <div className="relative">
                                 <img src={page.img1} alt="" />
-
-                                <button></button>
+                                <button>
+                                    <i className="fa fa-heart"></i>
+                                </button>
                             </div>
                         <div className="flex flex-col gap-[20px]">
                             <h1 className="font-bold text-[30px]">

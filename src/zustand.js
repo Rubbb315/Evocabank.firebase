@@ -1,0 +1,11 @@
+import { create } from "zustand"
+const useState = create((set) => ({
+    favorites: [],
+    toggleFavorites: (product) => set((state) => {
+        const exists = state.favorites.some(
+            (item) => item.id === product.id
+        )
+
+        
+    })
+}))
