@@ -483,7 +483,7 @@ function Biznes() {
                                     id: "biznes-img7",
                                     image: page.img7,
                                     title: page.h17,
-                                    price: page.pox1,
+                                    price: page.pox7,
                                     months: page.amis1
                                 })}
                                 className="absolute top-2 right-2"
