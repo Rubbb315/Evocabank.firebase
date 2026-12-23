@@ -106,7 +106,7 @@ function Mermasin() {
             </section>
             <br />
             <main>
-                <div className="flex items-center w-full bg-[#6400cd] h-[10vh]">
+                <div className="flex justify-evenly items-center w-full bg-[#6400cd] h-[10vh]">
                     <p className="text-white font-bold">
                         {page.titleyndhanur}
                     </p>
