@@ -132,6 +132,7 @@ function Mermasin() {
                         {page.titleefx}
                     </p>
                 </div>
+                <br />
             </main>
         </>
     );
