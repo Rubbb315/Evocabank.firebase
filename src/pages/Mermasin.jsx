@@ -166,7 +166,7 @@ function Mermasin() {
                 </div>
                 <br /><br />
                 <div>
-                    
+                    <img src={page.imgMareta} alt="" />
                 </div>
             </main>
         </>
