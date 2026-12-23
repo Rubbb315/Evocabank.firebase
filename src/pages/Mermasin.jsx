@@ -133,11 +133,11 @@ function Mermasin() {
                     </p>
                 </div>
                 <br />
-                <div>
+                <div className="flex gap-[10px]">
                     <Link to="/">
-                        <i className="fa fa-home"></i>
+                        <i className="fa fa-home text-gray-400"></i>
                     </Link>
-                    <p>
+                    <p className="text-gray-400">
                         {">"}
                     </p>
                     <p>
