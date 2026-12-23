@@ -2,11 +2,16 @@ import { useEffect, useState } from "react";
 import { db } from "../firebase";
 import { doc, getDoc } from "firebase/firestore";
 import { Link } from "react-router-dom";
-import Favorites from "./Favorites";
-
+import useStore from "../zustand";
 
 function Biznes() {
-    const favorites = useState
+    const favorites = useStore((state) => state.favorites)
+    const toggleFavorites = useStore((state) => state.toggleFavorites)
+
+    const isFavorite1 = favorites.some(
+        (item) => item.id === "biznes-img1"
+    )
+
     const [page, setPage] = useState(null);
 
     useEffect(() => {
@@ -25,8 +30,6 @@ function Biznes() {
     if (!page) {
         return <h1>Loading...</h1>;
     }
-
-    const isFavorite = favorites
 
     return (
         <>
@@ -146,12 +149,23 @@ function Biznes() {
                 <br /><br /><br />
                 <div className="flex flex-col justify-center w-full gap-[100px]">
                     <div className="flex w-full justify-center items-center gap-[100px]">
-                            <div className="relative">
-                                <img src={page.img1} alt="" />
-                                <button>
-                                    <i className="fa fa-heart"></i>
-                                </button>
-                            </div>
+                        <div className="relative">
+                            <img src={page.img1} alt="" />
+
+                            <button
+                                onClick={() => toggleFavorites({
+                                    id: "biznes-img1",
+                                    image: page.img1,
+                                    title: page.h11,
+                                    price: page.pox1,
+                                    months: page.amis1
+                                })}
+                                className="absolute top-2 right-2"
+                            >
+                                <i className={`fa fa-heart text-2xl ${isFavorite1 ? "text-red-500" : "text-gray-400"
+                                    }`}></i>
+                            </button>
+                        </div>
                         <div className="flex flex-col gap-[20px]">
                             <h1 className="font-bold text-[30px]">
                                 {page.h11}
@@ -186,8 +200,22 @@ function Biznes() {
                         </div>
                     </div>
                     <div className="flex w-full justify-center items-center gap-[100px]">
-                        <div>
-                            <img src={page.img2} alt="" />
+                        <div className="relative">
+                            <img src={page.img1} alt="" />
+
+                            <button
+                                onClick={() => toggleFavorites({
+                                    id: "biznes-img1",
+                                    image: page.img1,
+                                    title: page.h11,
+                                    price: page.pox1,
+                                    months: page.amis1
+                                })}
+                                className="absolute top-2 right-2"
+                            >
+                                <i className={`fa fa-heart text-2xl ${isFavorite1 ? "text-red-500" : "text-gray-400"
+                                    }`}></i>
+                            </button>
                         </div>
                         <div className="flex flex-col gap-[20px]">
                             <h1 className="font-bold text-[30px] whitespace-pre-line">
@@ -223,8 +251,22 @@ function Biznes() {
                         </div>
                     </div>
                     <div className="flex w-full justify-center items-center gap-[100px]">
-                        <div>
-                            <img src={page.img3} alt="" />
+                        <div className="relative">
+                            <img src={page.img1} alt="" />
+
+                            <button
+                                onClick={() => toggleFavorites({
+                                    id: "biznes-img1",
+                                    image: page.img1,
+                                    title: page.h11,
+                                    price: page.pox1,
+                                    months: page.amis1
+                                })}
+                                className="absolute top-2 right-2"
+                            >
+                                <i className={`fa fa-heart text-2xl ${isFavorite1 ? "text-red-500" : "text-gray-400"
+                                    }`}></i>
+                            </button>
                         </div>
                         <div className="flex flex-col gap-[20px]">
                             <h1 className="font-bold text-[30px] whitespace-pre-line">
@@ -273,8 +315,22 @@ function Biznes() {
                         </div>
                     </div>
                     <div className="flex w-full justify-center items-center gap-[100px]">
-                        <div>
-                            <img src={page.img4} alt="" />
+                        <div className="relative">
+                            <img src={page.img1} alt="" />
+
+                            <button
+                                onClick={() => toggleFavorites({
+                                    id: "biznes-img1",
+                                    image: page.img1,
+                                    title: page.h11,
+                                    price: page.pox1,
+                                    months: page.amis1
+                                })}
+                                className="absolute top-2 right-2"
+                            >
+                                <i className={`fa fa-heart text-2xl ${isFavorite1 ? "text-red-500" : "text-gray-400"
+                                    }`}></i>
+                            </button>
                         </div>
                         <div className="flex flex-col gap-[20px]">
                             <h1 className="font-bold text-[30px] whitespace-pre-line">
