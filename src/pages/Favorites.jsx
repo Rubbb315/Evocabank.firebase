@@ -1,10 +1,12 @@
 import useStore from "../zustand"
+import { Link } from "react-router-dom";
+
 function Favorites() {
     const favorites = useStore((state) => state.favorites)
     const toggleFavorites = useStore((state) => state.toggleFavorites)
     return (
         <>
-            <Link>
+            <Link to="/biznes">
                 <h1 className="text-[50px]">
                     {">"}
                 </h1>
