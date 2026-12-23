@@ -427,7 +427,7 @@ function Biznes() {
 
                             <button
                                 onClick={() => toggleFavorites({
-                                    id: "biznes-img1",
+                                    id: "biznes-img6",
                                     image: page.img1,
                                     title: page.h11,
                                     price: page.pox1,
