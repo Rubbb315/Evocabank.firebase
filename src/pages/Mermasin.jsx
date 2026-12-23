@@ -140,6 +140,9 @@ function Mermasin() {
                     <p>
                         {">"}
                     </p>
+                    <p>
+                        Մեր մասին
+                    </p>
                 </div>
             </main>
         </>
