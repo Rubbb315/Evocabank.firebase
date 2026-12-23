@@ -172,7 +172,7 @@ function Mermasin() {
                             {page.h1Mareta}
                         </h1>
                         <p>
-                            
+                            {page.titleMareta}
                         </p>
                     </div>
                 </div>
