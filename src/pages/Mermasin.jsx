@@ -119,6 +119,9 @@ function Mermasin() {
                     <p className="text-white font-bold">
                         {page.titlexek}
                     </p>
+                    <p className="text-white font-bold">
+                        {page.titlegorcynker}
+                    </p>
                 </div>
             </main>
         </>
