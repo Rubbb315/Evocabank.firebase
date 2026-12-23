@@ -113,6 +113,9 @@ function Mermasin() {
                     <p className="text-white font-bold">
                         {page.titlekarucvacq}
                     </p>
+                    <p className="text-white font-bold">
+                        {page.titlebajneterer}
+                    </p>
                 </div>
             </main>
         </>
