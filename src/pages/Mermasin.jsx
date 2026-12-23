@@ -167,11 +167,11 @@ function Mermasin() {
                 <br /><br />
                 <div>
                     <img className="w-[20%]" src={page.imgMareta} alt="" />
-                    <div>
+                    <div className="flex flex-col gap-[15px]">
                         <h1 className="text-[25px] text-[#6400cd] font-bold hover:underline">
                             {page.h1Mareta}
                         </h1>
-                        <p>
+                        <p className="whitespace-pre-line font-bold text-gray-800">
                             {page.titleMareta}
                         </p>
                     </div>
