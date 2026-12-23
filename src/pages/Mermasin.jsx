@@ -116,6 +116,9 @@ function Mermasin() {
                     <p className="text-white font-bold">
                         {page.titlebajneterer}
                     </p>
+                    <p className="text-white font-bold">
+                        {page.titlexek}
+                    </p>
                 </div>
             </main>
         </>
