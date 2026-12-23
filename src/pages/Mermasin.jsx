@@ -149,7 +149,7 @@ function Mermasin() {
                     <p>
                         Evoca-ի մասին
                     </p>
-                    <p>
+                    <p className="text-gray-400">
                         {">"}
                     </p>
                     <p>
