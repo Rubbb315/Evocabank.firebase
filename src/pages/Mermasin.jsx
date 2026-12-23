@@ -159,6 +159,11 @@ function Mermasin() {
                     </p>
                 </div>
                 <br /><br />
+                <div>
+                    <h1>
+                        {page.h1bajneterer}
+                    </h1>
+                </div>
             </main>
         </>
     );
