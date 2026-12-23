@@ -12,6 +12,10 @@ const useState = create((set) => ({
                     (item) => item.id !== product.id
                 )
             }
+        } else{
+            return{
+                
+            }
         }
     })
 }))
