@@ -476,7 +476,7 @@ function Biznes() {
                     </div>
                     <div className="flex w-full justify-center items-center gap-[100px]">
                         <div className="relative">
-                            <img src={page.img1} alt="" />
+                            <img src={page.img7} alt="" />
 
                             <button
                                 onClick={() => toggleFavorites({
