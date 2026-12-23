@@ -171,6 +171,9 @@ function Mermasin() {
                         <h1 className="text-[25px] text-[#6400cd] font-bold hover:underline">
                             {page.h1Mareta}
                         </h1>
+                        <p>
+                            
+                        </p>
                     </div>
                 </div>
             </main>
