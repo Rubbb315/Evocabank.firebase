@@ -4,9 +4,11 @@ function Favorites() {
     const toggleFavorites = useStore((state) => state.toggleFavorites)
     return (
         <>
-            <h1 className="">
-                {">"}
-            </h1>
+            <Link>
+                <h1 className="text-[50px]">
+                    {">"}
+                </h1>
+            </Link>
             <h1 className="text-[40px] font-bold text-center">Favorites</h1>
 
             <div className="flex gap-[20px] justify-center items-center w-full">
