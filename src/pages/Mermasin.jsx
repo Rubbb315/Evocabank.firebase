@@ -128,6 +128,9 @@ function Mermasin() {
                     <p className="text-white font-bold">
                         {page.titlecsr}
                     </p>
+                    <p className="text-white font-bold">
+                        {page.titleefx}
+                    </p>
                 </div>
             </main>
         </>
