@@ -135,7 +135,7 @@ function Mermasin() {
                     </p>
                 </div>
                 <br />
-                <div className="flex gap-[10px] pl-[50px]">
+                <div className="flex gap-[10px] pl-[7%]">
                     <Link to="/">
                         <i className="fa fa-home text-gray-400"></i>
                     </Link>
@@ -159,7 +159,7 @@ function Mermasin() {
                     </p>
                 </div>
                 <br /><br />
-                <div className="pl-[50px]">
+                <div className="pl-[7%]">
                     <h1 className="text-[40px] font-bold">
                         {page.h1bajneterer}
                     </h1>
