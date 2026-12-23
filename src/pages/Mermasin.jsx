@@ -3,7 +3,6 @@ import { db } from "../firebase";
 import { doc, getDoc } from "firebase/firestore";
 import { Link } from "react-router-dom";
 
-
 function Mermasin() {
     const [page, setPage] = useState(null);
 
@@ -105,6 +104,8 @@ function Mermasin() {
                     </button>
                 </div>
             </section>
+            <br />
+            
         </>
     );
 }
