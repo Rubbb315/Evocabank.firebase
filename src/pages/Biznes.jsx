@@ -277,15 +277,15 @@ function Biznes() {
 
                             <button
                                 onClick={() => toggleFavorites({
-                                    id: "biznes-img2",
-                                    image: page.img2,
-                                    title: page.h12,
-                                    price: page.pox2,
-                                    months: page.amis2
+                                    id: "biznes-img3",
+                                    image: page.img3,
+                                    title: page.h13,
+                                    price: page.pox3,
+                                    months: page.amis3
                                 })}
                                 className="absolute top-2 right-2"
                             >
-                                <i className={`fa fa-heart text-2xl ${isFavorite2 ? "text-red-500" : "text-gray-400"
+                                <i className={`fa fa-heart text-2xl ${isFavorite3 ? "text-red-500" : "text-gray-400"
                                     }`}></i>
                             </button>
                         </div>
