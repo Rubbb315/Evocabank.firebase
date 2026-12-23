@@ -111,9 +111,6 @@ function Biznes() {
                     <p className="text-white font-bold text-[20px] bg-[#5000cd] h-[10vh] w-[15%]">
                         {page.titlebiznesvarker}
                     </p>
-                    <Link to="/favorites">
-                        
-                    </Link>
                 </div>
                 <br />
                 <div className="flex gap-[20px] pl-[50px]">
@@ -134,10 +131,13 @@ function Biznes() {
                     </p>
                 </div>
                 <br />
-                <div>
+                <div className="flex items-center">
                     <h1 className="text-[40px] font-bold pl-[50px]  ">
                         {page.h1biznesvarker}
                     </h1>
+                    <Link to="/favorites">
+                        sd
+                    </Link>
                 </div>
                 <br /><br /><br />
                 <div className="flex flex-col justify-center w-full gap-[100px]">
