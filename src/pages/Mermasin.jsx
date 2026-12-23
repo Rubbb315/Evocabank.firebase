@@ -113,9 +113,11 @@ function Mermasin() {
                     <p className="text-white font-bold">
                         {page.titlekarucvacq}
                     </p>
-                    <p className="text-white font-bold">
-                        {page.titlebajneterer}
-                    </p>
+                    <div>
+                        <p className="text-white font-bold bg-[rgba(70,0,154,0.8)]">
+                            {page.titlebajneterer}
+                        </p>
+                    </div>
                     <p className="text-white font-bold">
                         {page.titlexek}
                     </p>
@@ -133,7 +135,7 @@ function Mermasin() {
                     </p>
                 </div>
                 <br />
-                <div className="flex gap-[10px]">
+                <div className="flex gap-[10px] pl-[50px]">
                     <Link to="/">
                         <i className="fa fa-home text-gray-400"></i>
                     </Link>
