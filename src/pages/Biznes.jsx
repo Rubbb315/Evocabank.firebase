@@ -15,21 +15,22 @@ function Biznes() {
         (item) => item.id === "biznes-img2"
     )
     const isFavorite3 = favorites.some(
-        (item) => item.id === "biznes-img1"
+        (item) => item.id === "biznes-img3"
     )
     const isFavorite4 = favorites.some(
-        (item) => item.id === "biznes-img2"
+        (item) => item.id === "biznes-img4"
     )
-    const isFavorite1 = favorites.some(
-        (item) => item.id === "biznes-img1"
+    const isFavorite5 = favorites.some(
+        (item) => item.id === "biznes-img5"
     )
-    const isFavorite2 = favorites.some(
-        (item) => item.id === "biznes-img2"
-    )const isFavorite1 = favorites.some(
-        (item) => item.id === "biznes-img1"
+    const isFavorite6 = favorites.some(
+        (item) => item.id === "biznes-img6"
     )
-    const isFavorite2 = favorites.some(
-        (item) => item.id === "biznes-img2"
+    const isFavorite7 = favorites.some(
+        (item) => item.id === "biznes-img7"
+    )
+    const isFavorite8 = favorites.some(
+        (item) => item.id === "biznes-img8"
     )
 
     const [page, setPage] = useState(null);
