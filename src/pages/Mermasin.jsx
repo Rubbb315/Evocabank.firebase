@@ -106,8 +106,8 @@ function Mermasin() {
             </section>
             <br />
             <main>
-                <div>
-                    
+                <div className="w-full bg-[#6400cd] h-[10vh]">
+
                 </div>
             </main>
         </>
