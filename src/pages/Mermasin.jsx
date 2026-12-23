@@ -107,7 +107,9 @@ function Mermasin() {
             <br />
             <main>
                 <div className="w-full bg-[#6400cd] h-[10vh]">
-
+                    <p>
+                        {}
+                    </p>
                 </div>
             </main>
         </>
