@@ -379,7 +379,7 @@ function Biznes() {
                                 })}
                                 className="absolute top-2 right-2"
                             >
-                                <i className={`fa fa-heart text-2xl ${isFavorite1 ? "text-red-500" : "text-gray-400"
+                                <i className={`fa fa-heart text-2xl ${isFavorite5 ? "text-red-500" : "text-gray-400"
                                     }`}></i>
                             </button>
                         </div>
