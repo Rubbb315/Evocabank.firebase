@@ -537,7 +537,7 @@ function Biznes() {
                                     image: page.img8,
                                     title: page.h18,
                                     price: page.pox8,
-                                    months: page.amis1
+                                    months: page.amis8
                                 })}
                                 className="absolute top-2 right-2"
                             >
