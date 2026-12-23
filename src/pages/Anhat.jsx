@@ -33,10 +33,12 @@ function Anhat() {
                     <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Biznes">
                         {page.titleBiznes}
                     </Link>
+                    <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Akntartayinvcharum">
+                        {page.titleAV}
+                    </Link>
                     <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Mermasin">
                         {page.titleMermasin}
                     </Link>
-                    <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleAV}</p>
                     <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleNorutyunner}</p>
                     <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleBlog}</p>
                     <p className="transition duration-[0.5s] hover:text-gray-300" >{page.titleKariera}</p>
@@ -66,9 +68,7 @@ function Anhat() {
             <br />
             <section className="flex w-full justify-evenly h-full items-center">
                 <div>
-                    <h1 className="text-[40px] font-bold uppercase text-purple-500">
-                        {page.h1evoca}
-                    </h1>
+                    <img src={page.imgevoca} alt="" />
                 </div>
                 <div className="text-[20px] font-bold flex gap-[20px]">
                     <p>
@@ -239,9 +239,7 @@ function Anhat() {
             <br /><br />
             <footer className="flex justify-evenly items-center bg-white w-full h-[60vh]">
                 <div className="flex flex-col gap-[30px]">
-                    <h1 className="uppercase text-[40px] text-[#6400cd]">
-                        {page.h1evocabank}
-                    </h1>
+                    <img className="w-[150px]" src={page.imgevoca} alt="" />
                     <p className="whitespace-pre-line font-bold">
                         {page.titlelocation}
                     </p>
