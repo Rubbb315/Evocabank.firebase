@@ -134,9 +134,12 @@ function Mermasin() {
                 </div>
                 <br />
                 <div>
-                    <Link>
+                    <Link to="/">
                         <i className="fa fa-home text-gray-400"></i>
                     </Link>
+                    <p>
+                        {">"}
+                    </p>
                 </div>
             </main>
         </>
