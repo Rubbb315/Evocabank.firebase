@@ -123,7 +123,10 @@ function Mermasin() {
                         {page.titlegorcynker}
                     </p>
                     <p className="text-white font-bold">
-                        {page.titleyndhanur}
+                        {page.titlemrcanakner}
+                    </p>
+                    <p className="text-white font-bold">
+                        {page.titlecsr}
                     </p>
                 </div>
             </main>
