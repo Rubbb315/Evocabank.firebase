@@ -152,6 +152,9 @@ function Mermasin() {
                     <p>
                         {">"}
                     </p>
+                    <p>
+                        Բաժնետերեր
+                    </p>
                 </div>
             </main>
         </>
