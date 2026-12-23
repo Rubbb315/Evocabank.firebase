@@ -113,8 +113,8 @@ function Mermasin() {
                     <p className="text-white font-bold">
                         {page.titlekarucvacq}
                     </p>
-                    <div>
-                        <p className="text-white font-bold bg-[rgba(70,0,154,0.8)]">
+                    <div className="flex items-center justify-center w-[150px] h-[10vh] bg-[rgba(70,0,154,0.8)]">
+                        <p className="text-white font-bold">
                             {page.titlebajneterer}
                         </p>
                     </div>
@@ -158,6 +158,7 @@ function Mermasin() {
                         Բաժնետերեր
                     </p>
                 </div>
+                <br /><br />
             </main>
         </>
     );
