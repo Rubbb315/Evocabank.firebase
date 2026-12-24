@@ -269,7 +269,7 @@ function Mermasin() {
                         {page.titlexekavarutyun}
                     </p>
                     <p>
-                        {page.titlebajneterer2}
+                        {page.titlebajneterer}
                     </p>
                     <p>
                         {page.titlehashvetutyunner}
