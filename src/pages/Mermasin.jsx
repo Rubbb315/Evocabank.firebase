@@ -227,20 +227,20 @@ function Mermasin() {
                     </div>
                 </div>
                 <br /><br />
-                <div>
+                <div className="flex flex-col gap-[20px] w-full justify-center items-center">
                     <div>
-                        <h1>
+                        <h1 className="font-bold text-[30px]">
                             {page.titlepastatxter}
                         </h1>
                     </div>
-                    <div>
-                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60%] font-bold">
+                    <div className="flex flex-col gap-[20px] items-center">
+                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60vw] font-bold">
                             {page.titlebankayinrext}
                         </p>
-                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60%] font-bold">
+                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60vw] font-bold">
                             {page.titlebankigrancum}
                         </p>
-                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60%] font-bold">
+                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60vw] font-bold">
                             {page.titlekonstand}
                         </p>
                     </div>
