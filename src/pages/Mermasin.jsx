@@ -228,9 +228,14 @@ function Mermasin() {
                 </div>
                 <br /><br />
                 <div>
-                    <h1>
-                        {page.titlepastatxter}
-                    </h1>
+                    <div>
+                        <h1>
+                            {page.titlepastatxter}
+                        </h1>
+                    </div>
+                    <div>
+
+                    </div>
                 </div>
             </main>
         </>
