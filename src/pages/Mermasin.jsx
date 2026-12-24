@@ -180,7 +180,7 @@ function Mermasin() {
                     </div>
                 </div>
                 <br /><br />
-                <div>
+                <div className="flex flex-col gap-[20px]">
                     <div className="flex flex-col gap-[20px] justify-center items-center w-full">
                         <h2 className="text-[30px] font-bold">
                             {page.titleat}
@@ -218,14 +218,15 @@ function Mermasin() {
                         </div>
                     </div>
                     <div className="flex flex-col gap-[20px] justify-center w-full items-center">
-                        <div className="bg-white w-[70%] p-[10px] text-white">
+                        <div className="font-bold bg-white w-[70%] p-[10px] text-gray-500 border border-gray-500 text-center rounded-[20px]">
                             {page.titletexekatvutyun}
                         </div>
-                        <div>
+                        <div className="font-bold bg-white w-[70%] p-[10px] text-gray-500 border border-gray-500 text-center rounded-[20px]">
                             {page.titletexekatvutyun2}
                         </div>
                     </div>
                 </div>
+                <br /><br />
             </main>
         </>
     );
