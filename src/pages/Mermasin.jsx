@@ -180,25 +180,25 @@ function Mermasin() {
                     </div>
                 </div>
                 <br /><br />
-                <div>
+                <div className="">
                     <h2 className="text-[30px] font-bold">
                         {page.titleat}
                     </h2>
-                    <div>
+                    <div className="flex flex-col gap-[20px] rounded-[10px] border border-[#6400cd]">
                         <h3 className="text-[20px] font-bold">
                             {page.titleushadrutyun}
                         </h3>
-                        <div>
-                            <p className="whitespace-pre-line">
+                        <div className="flex flex-col gap-[30px]">
+                            <p className="whitespace-pre-line text-[17px]">
                                 {page.klor1}
                             </p>
-                            <p className="whitespace-pre-line">
+                            <p className="whitespace-pre-line text-[17px]">
                                 {page.klor2}
                             </p>
-                            <p className="whitespace-pre-line">
+                            <p className="whitespace-pre-line text-[17px]">
                                 {page.klor3}
                             </p>
-                            <p className="whitespace-pre-line">
+                            <p className="whitespace-pre-line text-[17px]">
                                 {page.klor4}
                             </p>
                         </div>
