@@ -247,6 +247,83 @@ function Mermasin() {
                 </div>
             </main>
             <br /><br />
+            <footer className="flex justify-evenly items-center bg-white w-full h-[60vh]">
+                <div className="flex flex-col gap-[30px]">
+                    <img className="w-[150px]" src={page.imgevoca} alt="" />
+                    <p className="whitespace-pre-line font-bold">
+                        {page.titlelocation}
+                    </p>
+                    <p className="whitespace-pre-line font-bold">
+                        {page.titlehskoxutyun}
+                    </p>
+                    <img className="w-[150px]" src={page.imgITA} alt="" />
+                </div>
+                <div className="flex flex-col gap-[30px]">
+                    <p><b>
+                        {page.titlebankimasin}
+                    </b></p>
+                    <p>
+                        {page.titlemermasin}
+                    </p>
+                    <p>
+                        {page.titlexekavarutyun}
+                    </p>
+                    <p>
+                        {page.titlebajneterer}
+                    </p>
+                    <p>
+                        {page.titlehashvetutyunner}
+                    </p>
+                    <p>
+                        {page.titleiravakanakter}
+                    </p>
+                    <p>
+                        {page.titlesakagner}
+                    </p>
+                    <p>
+                        {page.titleogtarvoxguyq}
+                    </p>
+                </div>
+                <div className="flex flex-col gap-[30px]">
+                    <p><b>
+                        {page.titleogtakarhxumner}
+                    </b></p>
+                    <p className="whitespace-pre-line">
+                        {page.titlehachaxordiiravunq}
+                    </p>
+                    <p className="whitespace-pre-line">
+                        {page.titlehrch}
+                    </p>
+                    <p>
+                        {page.titlekargavorum}
+                    </p>
+                    <p>
+                        {page.titlegaxtniutyanq}
+                    </p>
+                    <p>
+                        {page.titlefinshinarar}
+                    </p>
+                </div>
+                <div className="flex flex-col gap-[30px]">
+                    <p><b>
+                        {page.titleaylhxumner}
+                    </b></p>
+                    <p>
+                        {page.titleevocaonline}
+                    </p>
+                    <p>
+                        {page.titlepahatuper}
+                    </p>
+                    <p>
+                        {page.titlehachaxharcer}
+                    </p>
+                </div>
+            </footer>
+            <section className="bg-gray-300 w-full flex items-center h-[20vh] justify-center">
+                <p className="whitespace-pre-line text-gray-500 text-center">
+                    {page.verjintext}
+                </p>
+            </section>
         </>
     );
 }
