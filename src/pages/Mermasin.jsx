@@ -234,7 +234,15 @@ function Mermasin() {
                         </h1>
                     </div>
                     <div>
-
+                        <p>
+                            {page.titlebankayinrext}
+                        </p>
+                        <p>
+                            {page.titlebankigrancum}
+                        </p>
+                        <p>
+                            {page.titlekonstand}
+                        </p>
                     </div>
                 </div>
             </main>
