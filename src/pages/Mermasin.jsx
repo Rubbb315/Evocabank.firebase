@@ -181,13 +181,14 @@ function Mermasin() {
                 </div>
                 <br /><br />
                 <div>
-                    <h2>
+                    <h2 className="text-[30px] font-bold">
                         {page.titleat}
                     </h2>
                     <div>
                         <h3>
-                            {page.}
+                            {page.titleushadrutyun}
                         </h3>
+
                     </div>
                 </div>
             </main>
