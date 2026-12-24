@@ -188,17 +188,17 @@ function Mermasin() {
                         <h3 className="text-[20px] font-bold">
                             {page.titleushadrutyun}
                         </h3>
-                        <p>
+                        <p className="whitespace-pre-line">
                             {page.klor1}
                         </p>
-                        <p>
-                            {page.klor1}
+                        <p className="whitespace-pre-line">
+                            {page.klor2}
                         </p>
-                        <p>
-                            {page.klor1}
+                        <p className="whitespace-pre-line">
+                            {page.klor3}
                         </p>
-                        <p>
-                            {page.klor1}
+                        <p className="whitespace-pre-line">
+                            {page.klor4}
                         </p>
                     </div>
                 </div>
