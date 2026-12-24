@@ -249,7 +249,7 @@ function Mermasin() {
             <br /><br />
             <footer className="flex justify-evenly items-center bg-white w-full h-[60vh]">
                 <div className="flex flex-col gap-[30px]">
-                    <img className="w-[150px]" src={page.imgevoca} alt="" />
+                    <img className="w-[150px]" src={page.imgevocabank} alt="" />
                     <p className="whitespace-pre-line font-bold">
                         {page.titlelocation}
                     </p>
@@ -269,7 +269,7 @@ function Mermasin() {
                         {page.titlexekavarutyun}
                     </p>
                     <p>
-                        {page.titlebajneterer}
+                        {page.titlebajneterer2}
                     </p>
                     <p>
                         {page.titlehashvetutyunner}
@@ -323,7 +323,7 @@ function Mermasin() {
                 <p className="whitespace-pre-line text-gray-500 text-center">
                     {page.verjintext}
                 </p>
-            </section>
+            </section>  
         </>
     );
 }
