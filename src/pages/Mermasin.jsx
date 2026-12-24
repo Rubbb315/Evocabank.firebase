@@ -179,10 +179,12 @@ function Mermasin() {
                         </p>
                     </div>
                 </div>
-                <br />
-                <h2>
-                
-                </h2>
+                <br /><br />
+                <div>
+                    <h2>
+                        {page.titleat}
+                    </h2>
+                </div>
             </main>
         </>
     );
