@@ -1,8 +1,8 @@
-
 import { useEffect, useState } from "react";
 import { db } from "../firebase";
 import { doc, getDoc } from "firebase/firestore";
 import { Link } from "react-router-dom";
+
 function Mermasin() {
     const [page, setPage] = useState(null);
     useEffect(() => {
@@ -15,9 +15,11 @@ function Mermasin() {
         }
         getPage();
     }, []);
+
     if (!page) {
         return <h1>Loading...</h1>;
     }
+    
     return (
         <>
             <header className="flex flex-col xl:flex-row justify-evenly items-center gap-[15px] xl:gap-0 w-full pt-[10px] px-[15px]">
