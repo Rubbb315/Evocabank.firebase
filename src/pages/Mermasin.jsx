@@ -227,6 +227,11 @@ function Mermasin() {
                     </div>
                 </div>
                 <br /><br />
+                <div>
+                    <h1>
+                        {page.titlepastatxter}
+                    </h1>
+                </div>
             </main>
         </>
     );
