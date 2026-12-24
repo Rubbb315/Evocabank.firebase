@@ -189,20 +189,30 @@ function Mermasin() {
                             {page.titleushadrutyun}
                         </h3>
                         <div className="flex flex-col gap-[30px]">
-                            <div>
+                            <div className="flex gap-[20px]">
+                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
                                 <p className="whitespace-pre-line text-[17px]">
                                     {page.klor1}
                                 </p>
                             </div>
-                            <p className="whitespace-pre-line text-[17px]">
-                                {page.klor2}
-                            </p>
-                            <p className="whitespace-pre-line text-[17px]">
-                                {page.klor3}
-                            </p>
-                            <p className="whitespace-pre-line text-[17px]">
-                                {page.klor4}
-                            </p>
+                            <div className="flex gap-[20px]">
+                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <p className="whitespace-pre-line text-[17px]">
+                                    {page.klor2}
+                                </p>
+                            </div>
+                            <div className="flex gap-[20px]">
+                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <p className="whitespace-pre-line text-[17px]">
+                                    {page.klor3}
+                                </p>
+                            </div>
+                            <div className="flex gap-[20px]">
+                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <p className="whitespace-pre-line text-[17px]">
+                                    {page.klor4}
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
