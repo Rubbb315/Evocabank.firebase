@@ -69,9 +69,7 @@ function Anhat() {
                     </select>
                 </div>
             </header>
-
             <br />
-
             <section className="flex flex-col lg:flex-row w-full justify-evenly gap-[20px] lg:gap-[10px] items-center px-[15px]">
                 <div>
                     <img className="w-[150px] md:w-[180px] lg:w-auto" src={page.imgevoca} alt="" />
@@ -94,12 +92,9 @@ function Anhat() {
                     </button>
                 </div>
             </section>
-
             <br />
-
             <main className="flex flex-col justify-center w-full">
 
-                {/* VISA INFINITY */}
                 <div className="flex flex-col lg:flex-row justify-around items-center gap-[30px] lg:gap-[20px] bg-black w-full min-h-[auto] lg:h-[80vh] py-[50px] lg:py-[20px] px-[20px] rounded-bl-[70px] lg:rounded-bl-[150px]">
                     <div className="flex flex-col gap-[20px] lg:gap-[30px] text-center lg:text-left">
                         <h1 className="text-white text-[25px] md:text-[32px] lg:text-[35px] 2xl:text-[40px] font-bold">
@@ -122,7 +117,6 @@ function Anhat() {
 
                 <br /><br />
 
-                {/* SCAN */}
                 <div className="flex flex-col lg:flex-row justify-center items-center gap-[30px] lg:gap-[50px] px-[20px]">
                     <div className="w-full md:w-[70%] lg:w-auto flex justify-center">
                         <img className="w-full max-w-[450px]" src={page.Scanimg} alt="" />
@@ -210,10 +204,8 @@ function Anhat() {
                         </button>
                     </div>
                     <div className="flex flex-col md:flex-row flex-wrap justify-center items-center gap-[30px] w-full px-[15px]">
-
                         <div className="rounded-[30px] bg-white w-full max-w-[438.5px] min-h-[450px] overflow-hidden">
                             <img className="w-full h-[230px] object-cover rounded-t-[30px]" src={page.imgpremiumbank} alt="" />
-
                             <div className="flex flex-col gap-[20px] p-[15px]">
                                 <h1 className="font-bold text-[18px] md:text-[20px]">
                                     {page.titlepremiumeb}
