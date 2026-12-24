@@ -65,7 +65,9 @@ function Biznes() {
                     <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Mermasin">
                         {page.titleMermasin}
                     </Link>
-                    <p className="transition duration-[0.5s] hover:text-gray-300">{page.titleNorutyunner}</p>
+                    <Link className="transition duration-[0.5s] hover:text-gray-300" to="/Norutyunner">
+                        {page.titleNorutyunner}
+                    </Link>
                     <p className="transition duration-[0.5s] hover:text-gray-300">{page.titleBlog}</p>
                     <p className="transition duration-[0.5s] hover:text-gray-300">{page.titleKariera}</p>
                 </div>

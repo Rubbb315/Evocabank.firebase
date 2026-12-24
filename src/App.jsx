@@ -5,6 +5,7 @@ import Biznes from "./pages/Biznes";
 import Mermasin from "./pages/Mermasin";
 import Akntartayinvcharum from "./pages/Akntartayinvcharum";
 import Favorites from "./pages/Favorites";
+import Norutyunner from "./pages/Norutyunner";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Route path="/akntartayinvcharum" element={<Akntartayinvcharum />} />
       <Route path="/mermasin" element={<Mermasin />} />
       <Route path="/favorites" element={<Favorites />} />
+      <Route path="/norutyunner" element={<Norutyunner />} />
     </Routes>
   );
 }

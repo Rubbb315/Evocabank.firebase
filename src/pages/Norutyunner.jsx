@@ -3,12 +3,12 @@ import { db } from "../firebase";
 import { doc, getDoc } from "firebase/firestore";
 import { Link } from "react-router-dom";
 
-function Mermasin() {
+function Norutyunner() {
     const [page, setPage] = useState(null);
 
     useEffect(() => {
         async function getPage() {
-            const docRef = doc(db, "pages", "mermasin");
+            const docRef = doc(db, "pages", "norutyunner");
             const docSnap = await getDoc(docRef);
 
             if (docSnap.exists()) {
@@ -25,9 +25,9 @@ function Mermasin() {
 
     return (
         <>
-            <h1>xbdiyxe</h1>
+            
         </>
     );
 }
 
-export default Mermasin;
+export default Norutyunner;
