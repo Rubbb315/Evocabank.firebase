@@ -217,7 +217,9 @@ function Mermasin() {
                             </div>
                         </div>
                     </div>
-
+                    <div>
+                        {page.titletexekatvutyun}
+                    </div>
                 </div>
             </main>
         </>
