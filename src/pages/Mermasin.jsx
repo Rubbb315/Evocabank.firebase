@@ -184,31 +184,31 @@ function Mermasin() {
                     <h2 className="text-[30px] font-bold">
                         {page.titleat}
                     </h2>
-                    <div className="flex flex-col gap-[20px] rounded-[10px] border border-[#6400cd]">
+                    <div className="flex flex-col gap-[20px] rounded-[10px] border border-[#6400cd] w-[70%]">
                         <h3 className="text-[20px] font-bold pl-[5%]">
                             {page.titleushadrutyun}
                         </h3>
-                        <div className="flex flex-col gap-[30px]">
+                        <div className="flex flex-col gap-[30px] pl-[10%]">
                             <div className="flex gap-[20px]">
-                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <div className="bg-[#6400cd] h-[2vh] w-[15px] rounded-[30px]"></div>
                                 <p className="whitespace-pre-line text-[17px]">
                                     {page.klor1}
                                 </p>
                             </div>
                             <div className="flex gap-[20px]">
-                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <div className="bg-[#6400cd] h-[2vh] w-[15px] rounded-[30px]"></div>
                                 <p className="whitespace-pre-line text-[17px]">
                                     {page.klor2}
                                 </p>
                             </div>
                             <div className="flex gap-[20px]">
-                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <div className="bg-[#6400cd] h-[2vh] w-[15px] rounded-[30px]"></div>
                                 <p className="whitespace-pre-line text-[17px]">
                                     {page.klor3}
                                 </p>
                             </div>
                             <div className="flex gap-[20px]">
-                                <div className="bg-[#6400cd] h-[2vh] w-[1%] rounded-[30px]"></div>
+                                <div className="bg-[#6400cd] h-[2vh] w-[15px] rounded-[30px]"></div>
                                 <p className="whitespace-pre-line text-[17px]">
                                     {page.klor4}
                                 </p>
