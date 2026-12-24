@@ -217,11 +217,13 @@ function Mermasin() {
                             </div>
                         </div>
                     </div>
-                    <div>
-                        {page.titletexekatvutyun}
-                    </div>
-                    <div>
-                        {page.titletexekatvutyun2}
+                    <div className="flex flex-col gap-[20px] justify-center w-full items-center">
+                        <div className="bg-white w-[70%] p-[10px] text-white">
+                            {page.titletexekatvutyun}
+                        </div>
+                        <div>
+                            {page.titletexekatvutyun2}
+                        </div>
                     </div>
                 </div>
             </main>
