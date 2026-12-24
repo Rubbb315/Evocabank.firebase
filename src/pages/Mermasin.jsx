@@ -234,13 +234,13 @@ function Mermasin() {
                         </h1>
                     </div>
                     <div>
-                        <p>
+                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60%] font-bold">
                             {page.titlebankayinrext}
                         </p>
-                        <p>
+                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60%] font-bold">
                             {page.titlebankigrancum}
                         </p>
-                        <p>
+                        <p className="bg-gray-300 p-[15px] rounded-[20px] w-[60%] font-bold">
                             {page.titlekonstand}
                         </p>
                     </div>
